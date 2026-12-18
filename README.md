@@ -3,7 +3,6 @@
 M.Sc. Statistics (Semester 3) project, Department of Statistics, Shivaji University, Kolhapur (2025-26).
 
 **Authors:** Prajakta Sanjay Kadam, Ashwini Netaji Zambre
-**Guide:** Dr. S. D. Pawar
 
 ## Overview
 India's Total Fertility Rate (TFR) fell from about 5.2 in 1971 to about 2.0 in 2020, below the replacement level of 2.1. The decline has not been uniform across states. This project analyses TFR trends for All India and 15 major states (1971-2020), tests whether states differ significantly, and forecasts TFR for 2021-2030 with ARIMA models.
